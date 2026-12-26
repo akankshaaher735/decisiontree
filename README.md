@@ -1,4 +1,4 @@
-# 💙 Lendora AI – Loan Approval Prediction
+# Lendora AI — Educational loan approval prediction prototype.
 
 Lendora AI is a Machine Learning web application that predicts whether a loan application is likely to be **Approved or Rejected** based on applicant details and financial information.
 
