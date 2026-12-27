@@ -4,6 +4,10 @@ Lendora AI is a Machine Learning web application that predicts whether a loan ap
 
 This educational prototype demonstrates how a trained classification model can be integrated into a Flask interface.
 
+## Application Preview
+
+![Live application interface](assets/application-preview.jpg)
+
 ## ✨ Features
 - Predicts loan approval status (Approved/Rejected).
 - Analyzes applicant and financial details.
